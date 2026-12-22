@@ -1,7 +1,7 @@
 {
   "languages": {
     "C++": 93800549,
-    "Python": 74707721,
+    "Python": 75209953,
     "C": 37649507,
     "Makefile": 16937180,
     "CMake": 9370059,
@@ -9,10 +9,10 @@
     "MATLAB": 3903207,
     "SWIG": 2991828,
     "Cython": 2532530,
-    "Kotlin": 1440828,
+    "Kotlin": 1511828,
     "Shell": 1355652,
-    "TeX": 1168396,
-    "TypeScript": 1067288,
+    "TeX": 1300229,
+    "TypeScript": 1071222,
     "HTML": 880692,
     "Linker Script": 592863,
     "Dart": 510527,
@@ -46,8 +46,8 @@
     "Lua": 139,
     "GDB": 41
   },
-  "repository_count": 158,
-  "lines_added_365_days": 16236237,
-  "line_stats_repositories": 149,
-  "line_stats_pending": 9
+  "repository_count": 159,
+  "lines_added_365_days": 16164962,
+  "line_stats_repositories": 143,
+  "line_stats_pending": 16
 }
