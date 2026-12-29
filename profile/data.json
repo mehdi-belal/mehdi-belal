@@ -1,16 +1,16 @@
 {
   "languages": {
-    "C++": 93796118,
-    "Python": 75238208,
-    "C": 37649507,
+    "C++": 93971561,
+    "Python": 75239416,
+    "C": 37652689,
     "Makefile": 16937180,
-    "CMake": 9370059,
+    "CMake": 9382872,
     "C#": 8854254,
     "MATLAB": 3903207,
     "SWIG": 2991828,
     "Cython": 2532530,
-    "Kotlin": 1511828,
-    "Shell": 1355652,
+    "Kotlin": 1618207,
+    "Shell": 1354996,
     "TeX": 1300229,
     "TypeScript": 1071222,
     "HTML": 886676,
@@ -19,11 +19,11 @@
     "Go": 279638,
     "ShaderLab": 260050,
     "PowerShell": 173486,
-    "Java": 159543,
+    "Java": 162099,
     "JavaScript": 102360,
     "CSS": 95144,
     "Groovy": 61337,
-    "Dockerfile": 56803,
+    "Dockerfile": 58026,
     "Swift": 48416,
     "PLpgSQL": 47666,
     "Fortran": 40333,
@@ -47,7 +47,7 @@
     "GDB": 41
   },
   "repository_count": 159,
-  "lines_added_365_days": 16251823,
-  "line_stats_repositories": 151,
-  "line_stats_pending": 8
+  "lines_added_365_days": 16157500,
+  "line_stats_repositories": 141,
+  "line_stats_pending": 18
 }
